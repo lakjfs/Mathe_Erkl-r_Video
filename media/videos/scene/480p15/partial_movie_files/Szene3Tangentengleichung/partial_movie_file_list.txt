@@ -1,0 +1,12 @@
+# This file records the segment order used by Manim.
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene3Tangentengleichung/a704ba346356407865c7274de41ff058ba0366a48858978630eeca8546200584.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene3Tangentengleichung/3d01d3bcb044473aa49359bd390891ba80b3e0d69671c836045a3483365be495.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene3Tangentengleichung/db274c0f408e59af12d0e62af0a9a69e4fab83efe8f306764d29cd3225e28de4.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene3Tangentengleichung/1e195fb8bb511efee9773afebfdeabf174ac8bd72b7347f3b957edd317a42a2e.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene3Tangentengleichung/a3ce4e88045a0d3fa0f68012d9b07d64230c1753590afb63280bf9c31d007972.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene3Tangentengleichung/a7521918f74a0e1e43e8a35a50fea239406842863ca408560e587e9e120b9ef5.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene3Tangentengleichung/753785f69ce0d6d85e61e6ff162a39abfeb59962f18b07856992620327b35143.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene3Tangentengleichung/f37312d0c91004bc8764295a1b7aef5015221e0e21c0ab197fa419726c5e147a.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene3Tangentengleichung/a5712ac92068fc14c810640675de73f4a4747ae9e583748d86f6c3eece809bca.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene3Tangentengleichung/c3a5b0887d52c2d7587e8deccc4d873fb6bfccb793e989c01c9dac56ac6adef1.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene3Tangentengleichung/757cd415b9e129755e3ba7726d799994ac04f06ebaff3ebdbf17fcdaa3806bf8.mp4'

@@ -1,0 +1,107 @@
+{
+  "slides": [
+    {
+      "loop": false,
+      "auto_next": false,
+      "playback_rate": 1.0,
+      "reversed_playback_rate": 1.0,
+      "notes": "",
+      "dedent_notes": true,
+      "skip_animations": false,
+      "src": null,
+      "type": "video",
+      "direction": "horizontal",
+      "file": "slides/files/Szene3Tangentengleichung/b7a3eb73b5f23c85.mp4",
+      "rev_file": "slides/files/Szene3Tangentengleichung/b7a3eb73b5f23c85_reversed.mp4"
+    },
+    {
+      "loop": false,
+      "auto_next": false,
+      "playback_rate": 1.0,
+      "reversed_playback_rate": 1.0,
+      "notes": "",
+      "dedent_notes": true,
+      "skip_animations": false,
+      "src": null,
+      "type": "video",
+      "direction": "horizontal",
+      "file": "slides/files/Szene3Tangentengleichung/a5a2132e41994fd9.mp4",
+      "rev_file": "slides/files/Szene3Tangentengleichung/a5a2132e41994fd9_reversed.mp4"
+    },
+    {
+      "loop": false,
+      "auto_next": false,
+      "playback_rate": 1.0,
+      "reversed_playback_rate": 1.0,
+      "notes": "",
+      "dedent_notes": true,
+      "skip_animations": false,
+      "src": null,
+      "type": "video",
+      "direction": "horizontal",
+      "file": "slides/files/Szene3Tangentengleichung/1402377db7c70045.mp4",
+      "rev_file": "slides/files/Szene3Tangentengleichung/1402377db7c70045_reversed.mp4"
+    },
+    {
+      "loop": false,
+      "auto_next": false,
+      "playback_rate": 1.0,
+      "reversed_playback_rate": 1.0,
+      "notes": "",
+      "dedent_notes": true,
+      "skip_animations": false,
+      "src": null,
+      "type": "video",
+      "direction": "horizontal",
+      "file": "slides/files/Szene3Tangentengleichung/23392d6b7265c722.mp4",
+      "rev_file": "slides/files/Szene3Tangentengleichung/23392d6b7265c722_reversed.mp4"
+    },
+    {
+      "loop": false,
+      "auto_next": false,
+      "playback_rate": 1.0,
+      "reversed_playback_rate": 1.0,
+      "notes": "",
+      "dedent_notes": true,
+      "skip_animations": false,
+      "src": null,
+      "type": "video",
+      "direction": "horizontal",
+      "file": "slides/files/Szene3Tangentengleichung/f1d2a6c8b68eb0e0.mp4",
+      "rev_file": "slides/files/Szene3Tangentengleichung/f1d2a6c8b68eb0e0_reversed.mp4"
+    },
+    {
+      "loop": false,
+      "auto_next": false,
+      "playback_rate": 1.0,
+      "reversed_playback_rate": 1.0,
+      "notes": "",
+      "dedent_notes": true,
+      "skip_animations": false,
+      "src": null,
+      "type": "video",
+      "direction": "horizontal",
+      "file": "slides/files/Szene3Tangentengleichung/39a87f62a5c04fe0.mp4",
+      "rev_file": "slides/files/Szene3Tangentengleichung/39a87f62a5c04fe0_reversed.mp4"
+    },
+    {
+      "loop": false,
+      "auto_next": false,
+      "playback_rate": 1.0,
+      "reversed_playback_rate": 1.0,
+      "notes": "",
+      "dedent_notes": true,
+      "skip_animations": false,
+      "src": null,
+      "type": "video",
+      "direction": "horizontal",
+      "file": "slides/files/Szene3Tangentengleichung/77ed638e383e4edf.mp4",
+      "rev_file": "slides/files/Szene3Tangentengleichung/77ed638e383e4edf_reversed.mp4"
+    }
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "background_color": "black"
+}

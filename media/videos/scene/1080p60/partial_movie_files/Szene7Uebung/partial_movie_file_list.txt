@@ -1,0 +1,12 @@
+# This file records the segment order used by Manim.
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/1080p60/partial_movie_files/Szene7Uebung/4ab7493826046d793162e44a4bba3c72cca7eaa3eb240edd5132b56a2bcb4445.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/1080p60/partial_movie_files/Szene7Uebung/7aff3cb47acf3d8719cbc10444139523fdc4283d654e2d1faa9af9c36dc9f8f1.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/1080p60/partial_movie_files/Szene7Uebung/afb57934c3c97db65a70f8acd30dec17b48cb65551a00e0d8be693f790725cdc.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/1080p60/partial_movie_files/Szene7Uebung/5375e30d1571c3fdf049ead449ea1894321c966e080ef1c589d948c74a8fe0aa.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/1080p60/partial_movie_files/Szene7Uebung/e901803b4c616fd208f33af6680721b814e81776159ba149126d5f765265e7b6.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/1080p60/partial_movie_files/Szene7Uebung/2ff7fdbe8f868153ecfd6b074d8589ac7b497c75be589a3548a01f01c430530c.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/1080p60/partial_movie_files/Szene7Uebung/2dcd0ed4a11ac6669e70b9c186b3390ed4199e4353164fa771b316ed0bc9abab.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/1080p60/partial_movie_files/Szene7Uebung/09688f4d59bd120c56270cf2df2716566ed453ee74268754c4c92d88cfb0cd04.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/1080p60/partial_movie_files/Szene7Uebung/585be057140a74b1dd4b475ae5f187261130c0c055af2544af75f4464c1e769a.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/1080p60/partial_movie_files/Szene7Uebung/4b72a140de3631d60c0e296e4363943c494e1dca463f8c4b5e5543e083cb2ec0.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/1080p60/partial_movie_files/Szene7Uebung/27c91abd905eff08f683b724d5e2de0a3c19e556b01a49cbfbc82011ffd43894.mp4'

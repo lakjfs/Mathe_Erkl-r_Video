@@ -1,0 +1,12 @@
+# This file records the segment order used by Manim.
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene7Uebung/6deed11ddcef13c3212ba938ba2bf7b7ff00256d6b5256d53cf06c11a131a9b3.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene7Uebung/735331c7c686bfabc22b73c29c541effb1678e185e86f31f139018cdf788d7a7.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene7Uebung/a2a2eadbbacc2af94bf283721c6e8c9d865a1ee30c454812810d4a11ae78fc12.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene7Uebung/9012ed1e6c02df54e09398575ceeba32f9bca52070e82b5e7350495da919f0ec.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene7Uebung/26c6d4c3c68d03076a0e040b93c8791dee90df686984b3c55ee0850983337890.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene7Uebung/cc9bd9a06d49318f9f07ae66a21c0d218905335f4d731d1a2c18d4d9cf7678dc.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene7Uebung/c23ed331f2f41a2c6531680700ecf29780dbd3e3afb9546609d64f9b8277c5cc.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene7Uebung/5a146e5a9f1c833457b153d3412452b538813f0c9db7bf5ee0765501e984aad4.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene7Uebung/bd01147dbb309c6749bf46611a9c94884c77076c6f2b963d047c526dfb89f214.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene7Uebung/e59079b819ce900fbdbcf3af0a7f4ad8b0cfd6b186226aca2f994b0d827670bc.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene7Uebung/692decf6897e1c29b184bb9b88f7ea385125234ec8626a0a40d906d8e24b542d.mp4'

@@ -1,0 +1,10 @@
+# This file records the segment order used by Manim.
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene6Rueckwaerts/94787749c05f742bb0306269080b410be9c7da37064c644ec5832e1bf5a80523.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene6Rueckwaerts/c4f2148fa615b17a3ac3f4f428ba644ad4e02c0d54a1cada6d9912d49bdf519e.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene6Rueckwaerts/68718b3cf274fe6f403631ee83e24b0758836f6d2092f6f6b7f0f70e9b844bcf.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene6Rueckwaerts/f3bae5767d0cd43293884961adcc535f5a30292ecf7e36aab25d5d45037efd99.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene6Rueckwaerts/ee59e3719d2219e3c8d4a57be4004d07f8abe25048020270d650c3549ad73963.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene6Rueckwaerts/4fe39a31d67a4cd4b269210345de328b37ed986b9b24e3ab8f5f1805ac598268.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene6Rueckwaerts/f44111433b997a759d2b9f58e872d43b6731c625c0737dd37b51675e6c7328b0.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene6Rueckwaerts/ffaa6989ac1340b20e6f6726840adec7c21fc8a7ce99b2d033fd59e9d5079735.mp4'
+file 'file:/home/bennm/Dokumente/Schule/Mathe/Erklär_Video/media/videos/scene/480p15/partial_movie_files/Szene6Rueckwaerts/600c37a292326e9e2b409ea6e34d8ac9a14905924ffe0eb93741c4030f5c599b.mp4'
